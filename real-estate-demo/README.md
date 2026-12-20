@@ -1,4 +1,4 @@
-# Aarvanta Developers - Real Estate Demo
+# Westbridge Developments - Real Estate Demo
 Responsive static demo website for presenting real estate website services to builders.
 
 ## Live demo
