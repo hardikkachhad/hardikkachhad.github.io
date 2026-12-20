@@ -1,4 +1,4 @@
-# Shreeji Developers - Real Estate Demo
+# Aarvanta Developers - Real Estate Demo
 Responsive static demo website for presenting real estate website services to builders.
 
 ## Live demo
